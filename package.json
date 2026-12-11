@@ -45,7 +45,7 @@
     "entities": "^9.0.0",
     "obug": "^3.0.0",
     "p-queue": "^10.0.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@11ty/eleventy": "^4.0.0-alpha.10",
